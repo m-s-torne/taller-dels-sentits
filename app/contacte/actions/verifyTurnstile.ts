@@ -8,8 +8,8 @@
  *
  * SECURITY: never log the token. Do not include `token` in any log line.
  */
-const SITEVERIFY_ENDPOINT = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
-const RETRY_DELAY_MS = 500;
+const SITEVERIFY_ENDPOINT = process.env.TURNSTILE_SITEVERIFY_ENDPOINT ?? 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
+const RETRY_DELAY_MS = Number(process.env.TURNSTILE_RETRY_DELAY_MS ?? 500);
 
 type SiteverifyResponse = {
   success: boolean;
