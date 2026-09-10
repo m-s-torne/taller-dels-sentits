@@ -242,7 +242,7 @@ describe('handleFormSubmit — confirmation email', () => {
 
     expect(result).toContain('Playfair Display'); // Font
     expect(result).toContain('linear-gradient'); // Gradient header
-    expect(result).toContain('#6b8ac6'); // Shakespeare color
+    expect(result).toContain('#4f6ea9'); // Shakespeare color
   });
 });
 

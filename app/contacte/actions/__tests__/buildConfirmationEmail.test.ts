@@ -66,7 +66,7 @@ describe('buildConfirmationEmail', () => {
   it('C9 — uses design system colors', async () => {
     const result = await buildConfirmationEmail(baseValidForm);
 
-    expect(result).toContain('#6b8ac6'); // shakespeare
+    expect(result).toContain('#4f6ea9'); // shakespeare
     expect(result).toContain('#676799'); // scampi
     expect(result).toContain('#4B3D66'); // jacarta
   });

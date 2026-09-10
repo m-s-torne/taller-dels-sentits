@@ -79,6 +79,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ca">
+      <head>
+        {/* Les fonts es baixen de fonts.gstatic.com via next/font/google */}
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+      </head>
       <body
         className={`${playfair.variable} ${inter.variable} antialiased`}
       >

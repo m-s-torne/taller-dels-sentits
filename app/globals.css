@@ -2,22 +2,24 @@
 
 /* Configurar colores personalizados */
 @theme {
-  --color-shakespeare: #6b8ac6;
+  /* 4.90:1 con text-lilac y 5.08:1 sobre blanc — compleix WCAG AA.
+     L'original #6b8ac6 es quedava en 3.33:1. */
+  --color-shakespeare: #4f6ea9;
   --color-scampi: #676799;
   --color-jacarta: #4B3D66;
   --color-violet-blue: #945696;
   --color-midnight: #212322;
   --color-lilac: #fffaf6;
   
-  --shadow-thick-shakespeare: 0 10px 0 0 #6b8ac6;
+  --shadow-thick-shakespeare: 0 10px 0 0 #4f6ea9;
   --shadow-thick-scampi: 0 10px 0 0 #676799;
   --shadow-thick-jacarta: 0 10px 0 0 #4B3D66;
   --shadow-thick-violet-blue: 0 10px 0 0 #945696;
   --shadow-thick-midnight: 0 10px 0 0 #212322;
   --shadow-thick-lilac: 0 10px 0 0 #fffaf6;
   
-  --shadow-thick-shakespeare-border-lilac: 0 10px 0 0 #6b8ac6, 0 10px 0 4px #fffaf6;
-  --shadow-thick-lilac-border-shakespeare: 0 10px 0 0 #fffaf6, 0 10px 0 4px #6b8ac6;
+  --shadow-thick-shakespeare-border-lilac: 0 10px 0 0 #4f6ea9, 0 10px 0 4px #fffaf6;
+  --shadow-thick-lilac-border-shakespeare: 0 10px 0 0 #fffaf6, 0 10px 0 4px #4f6ea9;
   --shadow-thick-lilac-border-scampi: 0 10px 0 0 #fffaf6, 0 10px 0 4px #676799;
   
   --font-georgia: Georgia, serif;

@@ -7,7 +7,7 @@ import { siteConfig } from '@/app/_lib/siteConfig';
 
 export const buildConfirmationEmail = async (data: ContactFormData): Promise<string> => {
   const colors = {
-    shakespeare: '#6b8ac6',
+    shakespeare: '#4f6ea9',
     scampi: '#676799',
     jacarta: '#4B3D66',
     lilac: '#fffaf6',

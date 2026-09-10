@@ -32,7 +32,7 @@ export async function GET() {
         <h1
           style={{
             fontSize: 52,
-            color: '#6b8ac6', // text-shakespeare
+            color: '#4f6ea9', // text-shakespeare
             textAlign: 'center',
             margin: 0,
             fontWeight: 300, // font-light

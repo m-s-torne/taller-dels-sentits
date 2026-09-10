@@ -42,7 +42,7 @@ export const buildEmailMessage = async (data: ContactFormData): Promise<string> 
 
   // Color palette from globals.css
   const colors = {
-    shakespeare: '#6b8ac6',
+    shakespeare: '#4f6ea9',
     scampi: '#676799',
     jacarta: '#4B3D66',
     'violet-blue': '#945696',

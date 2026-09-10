@@ -1,5 +1,6 @@
 "use client"
 import heroImg from '@/app/(home)/assets/images/miriam_porta.jpg'
+import Image from 'next/image';
 import { motion } from 'motion/react';
 import type { Variants } from 'motion/react';
 
@@ -30,10 +31,14 @@ const HeroSection = () => {
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-16">
           {/* Imagen circular a la izquierda */}
           <div className="shrink-0">
-            <img
+            {/* ponytail: imatge LCP — priority emet el preload amb fetchpriority=high */}
+            <Image
               className="object-[-3%_center] w-50 h-50 sm:w-62 sm:h-62 md:w-85 md:h-85 object-cover rounded-full shadow-lg"
-              src={heroImg.src}
-              alt="Taller dels Sentits - Artteràpia" 
+              src={heroImg}
+              alt="Taller dels Sentits - Artteràpia"
+              priority
+              placeholder="blur"
+              sizes="(min-width: 768px) 340px, (min-width: 640px) 248px, 200px"
             />
           </div>
 
