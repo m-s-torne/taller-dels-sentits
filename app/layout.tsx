@@ -6,6 +6,7 @@ import Header from "./_components/Header";
 import Footer from "./_components/Footer";
 import FloatingContactButtons from "./_components/ui/FloatingContactButtons";
 import { siteConfig } from "./_lib/siteConfig";
+import { StructuredData } from "./_components/StructuredData";
 
 const playfair = Playfair_Display({ 
   subsets: ['latin'],
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
     "artteràpia", "Vilanova i la Geltrú", "teràpia art", 
     "art teràpia", "centre artteràpia", "artteràpia individual",
     "artteràpia grupal", "teràpia emocional", "gestalt",
-    "artperdins", "art per dins", ""
+    "artperdins", "art per dins"
   ],
   authors: [
     { name: "Taller dels Sentits" }, 
@@ -82,6 +83,7 @@ export default function RootLayout({
       <head>
         {/* Les fonts es baixen de fonts.gstatic.com via next/font/google */}
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <StructuredData />
       </head>
       <body
         className={`${playfair.variable} ${inter.variable} antialiased`}

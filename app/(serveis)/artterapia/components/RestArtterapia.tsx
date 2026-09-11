@@ -54,9 +54,9 @@ export const RestArtterapia = ({ rest }: RestSectionProps) => {
                                     />
                                 </div>
                             </div>
-                            <h1 className="text-shakespeare! font-light text-lg sm:text-xl md:text-4xl leading-relaxed flex-1 pt-2">
+                            <h3 className="text-shakespeare! font-light text-lg sm:text-xl md:text-4xl leading-relaxed flex-1 pt-2">
                                 {session.desc}
-                            </h1>
+                            </h3>
                         </div>
                     ))}
                 </div>
