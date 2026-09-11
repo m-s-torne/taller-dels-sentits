@@ -3,7 +3,7 @@ import { legalData, legalSummary } from './lib/legalData';
 import { RenderTextWithLinks } from '@/app/_lib/renderTextWithLinks';
 
 export const metadata: Metadata = {
-  title: 'Avís Legal - Taller dels Sentits',
+  title: 'Avís Legal',
   description: 'Avís Legal del lloc web de Taller dels Sentits. Informació sobre el responsable del lloc web, condicions d\'ús, propietat intel·lectual i legislació aplicable.',
 };
 

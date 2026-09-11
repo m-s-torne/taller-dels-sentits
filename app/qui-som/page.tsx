@@ -1,4 +1,4 @@
-"use client"
+import type { Metadata } from 'next';
 import { RoundHeaderImage } from '../_components/RoundHeaderImage';
 import { quiSomData } from './lib/quiSomData';
 import { SectionHeading } from '@/app/_components/SectionHeading';
@@ -7,6 +7,12 @@ import { HeroSection } from '@/app/(serveis)/components';
 import headerImage from './assets/inici.jpg'
 import { MemberCard } from './components/MemberCard';
 import img1 from './assets/don_venim.jpg'
+
+export const metadata: Metadata = {
+    title: 'Qui som?',
+    description: "El Taller dels Sentits: 30 anys de trajectòria fent ArtSalut a Vilanova i la Geltrú. Coneix l'equip d'artterapeutes i col·laboradors.",
+    alternates: { canonical: '/qui-som' },
+};
 
 export default function QuiSom () {
     const sections = [

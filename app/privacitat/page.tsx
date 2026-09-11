@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { RenderTextWithLinks } from '@/app/_lib/renderTextWithLinks';
 
 export const metadata: Metadata = {
-  title: "Política de Privacitat - Taller dels Sentits",
+  title: "Política de Privacitat",
   description: "Política de privacitat i protecció de dades personals del Taller dels Sentits. Coneix com tractem les teves dades segons el RGPD.",
 };
 

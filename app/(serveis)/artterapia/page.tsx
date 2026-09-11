@@ -1,4 +1,4 @@
-"use client"
+import type { Metadata } from 'next';
 import { servicesData } from '@/app/_lib/servicesData';
 import headerImg from './assets/images/taller_dels_sentits_artterapia.jpg';
 import angel1 from './assets/images/angel_1.jpg';
@@ -18,6 +18,12 @@ import {
 import { carouselImages } from '@/app/(serveis)/artterapia/lib/carouselImages';
 import { ImageCarousel } from '@/app/(serveis)/components';
 import { RoundHeaderImage } from '@/app/_components/RoundHeaderImage';
+
+export const metadata: Metadata = {
+    title: 'Artteràpia',
+    description: "Acompanyem les persones en els seus processos vitals a través de les eines de l'Art. Sessions individuals i en grups reduïts a Vilanova i la Geltrú.",
+    alternates: { canonical: '/artterapia' },
+};
 
 export default function Artterapia() {
     const service = servicesData[0]; // artterapia

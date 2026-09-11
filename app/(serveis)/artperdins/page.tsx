@@ -1,4 +1,4 @@
-"use client"
+import type { Metadata } from 'next';
 import { servicesData } from '@/app/_lib/servicesData';
 import headerImg from './assets/images/taller_dels_sentits_artperdins.jpg';
 import arbre from './assets/images/arbre.jpg';
@@ -16,6 +16,12 @@ import { RestArtperDins } from './components/RestArtperdins';
 import { ImageCarousel } from '@/app/(serveis)/components';
 import { carouselImages1, carouselImages2 } from './lib/carouselImages';
 import { RoundHeaderImage } from '@/app/_components/RoundHeaderImage';
+
+export const metadata: Metadata = {
+    title: 'Artperdins',
+    description: "Cursos anuals d'Acompanyament Creatiu d'Expressió Artística per a Adolescents, Joves i Adults a Vilanova i la Geltrú.",
+    alternates: { canonical: '/artperdins' },
+};
 
 export default function Artperdins() {
     const service = servicesData.find(s => s.id === 'artperdins')!;

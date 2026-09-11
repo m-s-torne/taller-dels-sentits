@@ -1,3 +1,4 @@
+"use client"
 import { motion } from 'motion/react';
 import type { Variants } from 'motion/react';
 import { SectionHeading } from '@/app/_components/SectionHeading';
