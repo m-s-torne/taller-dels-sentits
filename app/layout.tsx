@@ -8,10 +8,13 @@ import FloatingContactButtons from "./_components/ui/FloatingContactButtons";
 import { siteConfig } from "./_lib/siteConfig";
 import { StructuredData } from "./_components/StructuredData";
 
-const playfair = Playfair_Display({ 
+// Playfair nomes s'aplica a h1-h6. Els titulars fan servir font-light (300) via
+// SectionHeading i font-bold (700) a les pagines legals; 500 i 600 no s'usen en
+// cap encapcalament, i no hi ha cap h1-h6 en cursiva (les cites son <p>, Inter).
+const playfair = Playfair_Display({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  style: ['normal', 'italic'],
+  weight: ['400', '700'],
+  style: ['normal'],
   variable: '--font-playfair',
   display: 'swap',
 });
