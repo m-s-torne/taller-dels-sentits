@@ -81,8 +81,9 @@ export default function RootLayout({
   return (
     <html lang="ca">
       <head>
-        {/* Les fonts es baixen de fonts.gstatic.com via next/font/google */}
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        {/* Sense preconnect a fonts.gstatic.com: next/font/google auto-allotja
+            les fonts al nostre domini en temps de build, mai s'hi connecta.
+            PageSpeed el marcava com "preconnexio no utilitzada". */}
         <StructuredData />
       </head>
       <body

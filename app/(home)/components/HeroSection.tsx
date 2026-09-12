@@ -39,6 +39,7 @@ const HeroSection = () => {
               priority
               placeholder="blur"
               sizes="(min-width: 768px) 340px, (min-width: 640px) 248px, 200px"
+              quality={72}
             />
           </div>
 
