@@ -50,6 +50,11 @@ export interface ServiceSectionType {
         buttonText: string;
         content: string[];
         listItems?: string[];
+        link?: {
+            intro: string;
+            label: string;
+            href: string;
+        };
     };
     disclaimer: string[];
     reviews?: Review[];

@@ -88,6 +88,11 @@ export const servicesData: ServiceSectionType[] = [
                 `Incrementa l'autonomia`,
                 `Disminueix l'ansietat i pot ser una eina de gran valor per elaborar experiències traumàtiques o dificultats passades o del present`,
             ],
+            link: {
+                intro: `Per saber-ne més, clica l'enllaç:`,
+                label: `LA VULNERABILITAT COM A FORTALESA. Conferència sobre artteràpia. A càrrec de Míriam Artigas`,
+                href: `https://youtu.be/36V_v_ot_u8`,
+            },
         },
         bgColor: 'bg-lilac',
         contentKey: 'artterapia',

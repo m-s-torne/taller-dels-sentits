@@ -9,6 +9,11 @@ interface MoreContentSectionProps {
         buttonText: string;
         content: string[];
         listItems?: string[];
+        link?: {
+            intro: string;
+            label: string;
+            href: string;
+        };
     };
     images?: { src: string; alt: string }[];
 }
@@ -75,6 +80,19 @@ export const MoreContentSection = ({ moreContent, images }: MoreContentSectionPr
                                                             <li key={idx}>{item}</li>
                                                         ))}
                                                     </ul>
+                                                )}
+                                                {isLastItem && moreContent.link && (
+                                                    <p className="text-lilac! font-light text-sm sm:text-base lg:text-lg leading-relaxed">
+                                                        {moreContent.link.intro}{' '}
+                                                        <a
+                                                            href={moreContent.link.href}
+                                                            target="_blank"
+                                                            rel="noopener noreferrer"
+                                                            className="text-lilac! underline font-medium hover:text-lilac/70!"
+                                                        >
+                                                            {moreContent.link.label}
+                                                        </a>
+                                                    </p>
                                                 )}
                                             </div>
                                         </div>
