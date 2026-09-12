@@ -31,4 +31,9 @@ export const siteConfig = {
   contactPhoneWa: process.env.NEXT_PUBLIC_CONTACT_PHONE_WA!,
   contactEmailSchools: process.env.NEXT_PUBLIC_CONTACT_EMAIL_SCHOOLS!,
   turnstileSiteKey: process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY!,
+  // Opcionals a proposit: si falten, el JSON-LD cau a l'adreca en text pla.
+  // Posar-les al bloc de validacio de dalt tombaria el lloc sencer en un
+  // desplegament on encara no estiguin donades d'alta.
+  businessStreet: process.env.NEXT_PUBLIC_BUSINESS_STREET,
+  businessPostalCode: process.env.NEXT_PUBLIC_BUSINESS_POSTAL_CODE,
 };

@@ -1,8 +1,19 @@
 import { siteConfig } from '@/app/_lib/siteConfig';
 
-/* ponytail: businessAddress és una cadena plana a siteConfig, així que address
-   va com a text. Desglossar-la en PostalAddress (streetAddress, postalCode...)
-   demanaria camps que no tenim. */
+/* Si tenim carrer i codi postal, emetem un PostalAddress desglossat (el que
+   Google fa servir per situar el negoci al mapa). Si no, l'adreça en text pla. */
+const address =
+    siteConfig.businessStreet && siteConfig.businessPostalCode
+        ? {
+              '@type': 'PostalAddress',
+              streetAddress: siteConfig.businessStreet,
+              addressLocality: 'Vilanova i la Geltrú',
+              addressRegion: 'Barcelona',
+              postalCode: siteConfig.businessPostalCode,
+              addressCountry: 'ES',
+          }
+        : siteConfig.businessAddress;
+
 const localBusiness = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
@@ -12,7 +23,7 @@ const localBusiness = {
     url: siteConfig.siteUrl,
     email: siteConfig.contactEmail,
     telephone: siteConfig.contactPhone,
-    address: siteConfig.businessAddress,
+    address,
     areaServed: 'Vilanova i la Geltrú',
     image: `${siteConfig.siteUrl}/api/og`,
 };
