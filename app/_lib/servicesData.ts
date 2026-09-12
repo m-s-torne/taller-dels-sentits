@@ -90,8 +90,9 @@ export const servicesData: ServiceSectionType[] = [
             ],
             link: {
                 intro: `Per saber-ne més, clica l'enllaç:`,
-                label: `LA VULNERABILITAT COM A FORTALESA. Conferència sobre artteràpia. A càrrec de Míriam Artigas`,
+                label: `LA VULNERABILITAT COM A FORTALESA`,
                 href: `https://youtu.be/36V_v_ot_u8`,
+                after: `Conferència sobre artteràpia. A càrrec de Míriam Artigas`,
             },
         },
         bgColor: 'bg-lilac',

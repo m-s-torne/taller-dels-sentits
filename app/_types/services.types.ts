@@ -54,6 +54,7 @@ export interface ServiceSectionType {
             intro: string;
             label: string;
             href: string;
+            after?: string;
         };
     };
     disclaimer: string[];
