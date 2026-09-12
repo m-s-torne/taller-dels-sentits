@@ -171,7 +171,7 @@ export const servicesData: ServiceSectionType[] = [
             },
             {
                 review: `
-                    Trabajar en sesiones idividuales con Miriam es laborioso
+                    Trabajar en sesiones idividuales con Míriam es laborioso
                     y por ello, muy enriquecedor. Sabe guiarte y, sobretodo,
                     acompañarte amorosamente en el camino que emprendes para
                     mejorar o para solventar esa encrucijada que se te presenta.
@@ -187,13 +187,13 @@ export const servicesData: ServiceSectionType[] = [
             },
             {
                 review: `
-                    Las sesiones de Arteterapia con Miriam me han ayudado a transitar
-                    momentos vitales de alta intensidad emocional. En cada sesión Miriam
+                    Las sesiones de Arteterapia con Míriam me han ayudado a transitar
+                    momentos vitales de alta intensidad emocional. En cada sesión Míriam
                     me ha guiado con exquisita delicadeza a conectar con mi interior,
                     a dar forma o expresión a aquello que sentía. Han sido una llave de entrada
                     a una parte de mí que tenía algo olvidada, esa parte más intuitiva, creadora
                     y sanadora que todas llevamos dentro. Ha sido un trabajo altamente terapéutico
-                    que recomiendo a cualquiera. Gracias de todo corazón, Miriam.`,
+                    que recomiendo a cualquiera. Gracias de todo corazón, Míriam.`,
                 author: `Raquel.`,
             }
         ],
