@@ -37,6 +37,7 @@ const HeroSection = () => {
               src={heroImg}
               alt="Taller dels Sentits - Artteràpia"
               priority
+              fetchPriority="high"
               placeholder="blur"
               sizes="(min-width: 768px) 340px, (min-width: 640px) 248px, 200px"
               quality={72}

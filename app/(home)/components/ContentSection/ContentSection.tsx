@@ -1,5 +1,4 @@
 ﻿"use client"
-import './ContentSection.css';
 import { contentSteps } from '@/app/(home)/lib/steps';
 import { useContentSection } from '@/app/(home)/hooks/useContentSection';
 import ContentDisplay from './ContentDisplay';

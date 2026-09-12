@@ -45,3 +45,19 @@ h1, h2, h3, h4, h5, h6, p, a {
 /* Prevenir overflow horizontal en toda la app */
 /* overflow-x en html/body crea un contenidor de scroll diferent del viewport,
    trencant la restauració de scroll del navegador. S'usa un wrapper div en el layout. */
+
+/* Scroll intern del text de ContentSection, sense barra visible.
+   Viu aquí i no en un CSS propi del component: un fitxer a part generava una
+   segona petició de full d'estil al camí crític, i PageSpeed la comptava com a
+   bloqueig de renderització. Les regles .custom-scrollbar que hi havia al costat
+   estaven mortes (cap component les feia servir). */
+.no-user-scroll {
+    overflow-y: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    overscroll-behavior: contain;
+}
+
+.no-user-scroll::-webkit-scrollbar {
+    display: none;
+}

@@ -1,5 +1,4 @@
 import { FadeInView } from '@/app/_components/FadeInView';
-import CorazonIcon from '@/app/_assets/iconos/ESPACIO/CORAZON.svg';
 
 interface LongDescriptionProps {
     longDescription: string[];
