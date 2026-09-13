@@ -1,0 +1,5 @@
+# pnpm 12 ja no llegeix "pnpm.onlyBuiltDependencies" de package.json:
+# els paquets autoritzats a executar scripts de build van aqui.
+allowBuilds:
+  sharp: true
+  unrs-resolver: true
