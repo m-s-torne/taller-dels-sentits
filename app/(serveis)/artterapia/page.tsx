@@ -11,6 +11,7 @@ import {
     DisclaimerSection,
     ReviewsSection,
     StaticQuote,
+    VideoLink,
 } from '@/app/(serveis)/components';
 import {
     RestArtterapia,
@@ -39,6 +40,8 @@ export default function Artterapia() {
 
                 <LongDescription longDescription={service.longDescription} />
                 
+                {service.moreContent.link && <VideoLink link={service.moreContent.link} />}
+
                 <RestArtterapia rest={service.rest!} />
 
                 <QuestionCarousel questions={service.questions} />

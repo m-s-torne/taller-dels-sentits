@@ -1,5 +1,4 @@
 "use client"
-import Link from 'next/link';
 import { motion, AnimatePresence } from 'motion/react';
 import { FadeInView } from '@/app/_components/FadeInView';
 import { useState } from 'react';
@@ -10,12 +9,6 @@ interface MoreContentSectionProps {
         buttonText: string;
         content: string[];
         listItems?: string[];
-        link?: {
-            intro: string;
-            label: string;
-            href: string;
-            after?: string;
-        };
     };
     images?: { src: string; alt: string }[];
 }
@@ -82,20 +75,6 @@ export const MoreContentSection = ({ moreContent, images }: MoreContentSectionPr
                                                             <li key={idx}>{item}</li>
                                                         ))}
                                                     </ul>
-                                                )}
-                                                {isLastItem && moreContent.link && (
-                                                    <p className="text-lilac! font-light text-sm sm:text-base lg:text-lg leading-relaxed mt-6 pt-6 border-t-2 border-lilac/30">
-                                                        {moreContent.link.intro}{' '}
-                                                        <Link
-                                                            href={moreContent.link.href}
-                                                            target="_blank"
-                                                            rel="noopener noreferrer"
-                                                            className="text-lilac! underline underline-offset-4 font-semibold hover:text-lilac/70!"
-                                                        >
-                                                            {moreContent.link.label}
-                                                        </Link>
-                                                        {moreContent.link.after && `. ${moreContent.link.after}`}
-                                                    </p>
                                                 )}
                                             </div>
                                         </div>
