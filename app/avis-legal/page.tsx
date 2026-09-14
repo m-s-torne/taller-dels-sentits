@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function AvisLegalPage() {
   return (
-    <main className="min-h-screen bg-lilac">
+    <main className="min-h-screen bg-lilac mt-18">
       <div className="container mx-auto px-4 py-16 md:py-24 max-w-4xl">
         {/* Header */}
         <header className="mb-12">

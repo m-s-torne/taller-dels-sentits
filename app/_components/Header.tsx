@@ -6,6 +6,7 @@ import { useHeader } from '@/app/_hooks/useHeader';
 import { useIsActive } from '@/app/_hooks/useIsActive';
 import { DropDown } from './ui/DropDown';
 import { servicesMenu } from '@/app/_lib/servicesMenu';
+import { legalMenu } from '@/app/_lib/legalMenu';
 
 interface HeaderProps {
   logoImg: string;
@@ -22,6 +23,10 @@ const Header = ({ logoImg }: HeaderProps) => {
     toggleServices,
     setIsServicesOpen,
     servicesRef,
+    isLegalOpen,
+    toggleLegal,
+    setIsLegalOpen,
+    legalRef,
   } = useHeader();
   const isActive = useIsActive();
 
@@ -76,7 +81,7 @@ const Header = ({ logoImg }: HeaderProps) => {
               </AnimatePresence>
             </li>
             <li>
-              <Link 
+              <Link
                 className={`hover:text-shakespeare! transition-colors duration-200 ${
                   isActive('/qui-som') ? 'text-shakespeare! font-bold' : ''
                 }`}
@@ -84,6 +89,25 @@ const Header = ({ logoImg }: HeaderProps) => {
               >
                 QUI SOM?
               </Link>
+            </li>
+            <li ref={legalRef} className="relative">
+              <button
+                onClick={toggleLegal}
+                className={`hover:text-shakespeare! hover:cursor-pointer transition-colors duration-200 ${
+                  isActive('/avis-legal') || isActive('/privacitat') ? 'text-shakespeare! font-bold' : ''
+                }`}
+              >
+                LEGAL
+              </button>
+              <AnimatePresence>
+                {isLegalOpen && (
+                  <DropDown
+                    services={legalMenu}
+                    setIsServicesOpen={setIsLegalOpen}
+                    isActive={isActive}
+                  />
+                )}
+              </AnimatePresence>
             </li>
           </ul>
           <Link href="/contacte">
@@ -167,7 +191,7 @@ const Header = ({ logoImg }: HeaderProps) => {
                   </AnimatePresence>
                 </li>
                 <li>
-                  <Link 
+                  <Link
                     className={`hover:text-shakespeare! hover:cursor-pointer transition-colors duration-200 ${
                       isActive('/qui-som') ? 'text-shakespeare' : ''
                     }`}
@@ -176,6 +200,44 @@ const Header = ({ logoImg }: HeaderProps) => {
                   >
                     QUI SOM?
                   </Link>
+                </li>
+                <li className="flex flex-col items-center gap-4">
+                  <button
+                    onClick={toggleLegal}
+                    className={`hover:text-shakespeare! transition-colors hover:cursor-pointer duration-200 ${
+                      isActive('/avis-legal') || isActive('/privacitat') ? 'text-shakespeare' : ''
+                    }`}
+                  >
+                    LEGAL
+                  </button>
+                  <AnimatePresence>
+                    {isLegalOpen && (
+                      <motion.ul
+                        initial={{ opacity: 0, height: 0 }}
+                        animate={{ opacity: 1, height: 'auto' }}
+                        exit={{ opacity: 0, height: 0 }}
+                        transition={{ duration: 0.2 }}
+                        className="flex flex-col items-center gap-4 text-base"
+                      >
+                        {legalMenu.map((item) => (
+                          <li key={item.href}>
+                            <Link
+                              href={item.href}
+                              onClick={() => {
+                                setIsLegalOpen(false);
+                                setIsMenuOpen(false);
+                              }}
+                              className={`hover:text-shakespeare! hover:cursor-pointer transition-colors duration-200 ${
+                                isActive(item.href) ? 'text-shakespeare font-bold' : ''
+                              }`}
+                            >
+                              {item.name}
+                            </Link>
+                          </li>
+                        ))}
+                      </motion.ul>
+                    )}
+                  </AnimatePresence>
                 </li>
               </ul>
               <Link 

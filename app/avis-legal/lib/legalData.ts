@@ -1,4 +1,4 @@
-import { siteConfig } from "@/app/_lib/siteConfig";
+import { siteConfig, fullAddress } from "@/app/_lib/siteConfig";
 
 export interface LegalSection {
   id: string;
@@ -14,7 +14,7 @@ export const legalData: LegalSection[] = [
       "En compliment de la Llei 34/2002, de 11 de juliol, de Serveis de la Societat de la Informació i de Comerç Electrònic (LSSI), s'informa que:",
       `Titular: ${siteConfig.ownerName}`,
       `NIF: ${siteConfig.ownerNif}`,
-      `Domicili Professional: ${siteConfig.businessAddress}`,
+      `Domicili Professional: ${fullAddress}`,
       `Correu Electrònic: ${siteConfig.contactEmail}`,
       `Telèfon: ${siteConfig.contactPhone}`,
       `Nom Comercial: ${siteConfig.businessName}`,

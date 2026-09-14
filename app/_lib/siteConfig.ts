@@ -37,3 +37,15 @@ export const siteConfig = {
   businessStreet: process.env.NEXT_PUBLIC_BUSINESS_STREET,
   businessPostalCode: process.env.NEXT_PUBLIC_BUSINESS_POSTAL_CODE,
 };
+
+/* Adreça completa per als textos legals (avis legal, privacitat), que han
+   d'identificar el domicili amb carrer i codi postal. Si les variables
+   opcionals no hi son, cau a businessAddress i no trenca res. */
+export const fullAddress = [
+  siteConfig.businessStreet,
+  siteConfig.businessPostalCode && siteConfig.businessAddress
+    ? `${siteConfig.businessPostalCode} ${siteConfig.businessAddress}`
+    : siteConfig.businessAddress,
+]
+  .filter(Boolean)
+  .join(', ');

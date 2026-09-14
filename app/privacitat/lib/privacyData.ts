@@ -1,4 +1,4 @@
-import { siteConfig } from "@/app/_lib/siteConfig";
+import { siteConfig, fullAddress } from "@/app/_lib/siteConfig";
 
 export interface PrivacySection {
   id: string;
@@ -15,7 +15,7 @@ export const privacyData = {
   responsable: {
     nombre: siteConfig.businessName,
     nif: siteConfig.ownerNif,
-    direccion: siteConfig.businessAddress,
+    direccion: fullAddress,
     email: siteConfig.contactEmail,
     telefono: siteConfig.contactPhone,
   },
@@ -26,7 +26,7 @@ export const privacyData = {
       title: "1. Qui és el responsable del tractament de les teves dades?",
       content: `Responsable: ${siteConfig.businessName}
 NIF: ${siteConfig.ownerNif}
-Adreça: ${siteConfig.businessAddress}
+Adreça: ${fullAddress}
 Correu electrònic: ${siteConfig.contactEmail}
 Telèfon: ${siteConfig.contactPhone}
 
@@ -161,7 +161,7 @@ En cas de canvis substancials que requereixin el teu consentiment, t'informarem 
 
 Correu electrònic: ${siteConfig.contactEmail}
 Telèfon: ${siteConfig.contactPhone}
-Adreça postal: ${siteConfig.businessAddress}
+Adreça postal: ${fullAddress}
 
 Estem a la teva disposició per resoldre qualsevol dubte sobre el tractament de les teves dades personals.`,
     },
