@@ -1,5 +1,4 @@
 import miriamImage from '../assets/miriam1.jpg';
-import victorImage from '../assets/victor.jpg';
 import marionaImage from '../assets/mariona.jpg';
 import type { QuiSomData } from '../types/quiSom.types';
 
@@ -103,31 +102,11 @@ export const quiSomData: QuiSomData = {
   },
   collaborators: {
     title: "COL.LABORADORS",
-    intro: `El Víctor Malràs i la Mariona Farreras col.laboren de fa anys al Taller. Han portat moltes sessions
-            dins les seves aules així com han participat i elaborat diversos projectes externs. De fa un temps,
+    intro: `La Mariona Farreras col.labora de fa anys al Taller. Ha portat moltes sessions
+            dins les seves aules així com ha participat i elaborat diversos projectes externs. De fa un temps,
             el projecte pedagògic i de divulgació de les arts plàstiques "Aprendre a Mirar un Quadre" és dut a
-            terme per ells dos.`,
+            terme per ella.`,
     members: [
-      {
-        name: "Víctor Malràs",
-        bio: [
-          "Psicòleg de formació, Artterapeuta de cor i Terapeuta familiar sistèmic com a modus vivendi.",
-
-          `En els últims anys, com a col.laborador del Taller dels Sentits, he configurat i realitzat el
-          projecte “tots els colors de l’aire” per a les escoles de primària; el projecte "Guardar la
-          Vida" de l'Ajuntament de Vilanova i la Geltrú per a Centres de dia i Residències; el
-          projecte per a persones cuidadores a càrrec de persones amb diagnòstic TEA dels
-          Serveis Socials del Consell Comarcal del Garraf i pel Projecte Enveliment Km 0; així com
-          formacions i acompanyament al professorat.`,
-
-          `He conduït diferents tipologies de dispositius artterapèutics: adults amb psicopatologia a
-          l’Hospital de Dia de Salut Mental del Garraf (Parc Sanitari de Sant Joan de Déu); grups de
-          dones en el servei d’atenció a la dona, SIAD de Vilafranca del Penedès; infants amb
-          dificultats emocionals i conductuals i les seves famílies; grups d’infants en contextos
-          educatius formals i no formals, etc...`
-        ],
-        image: victorImage
-      },
       {
         name: "Mariona Farreras",
         bio: [

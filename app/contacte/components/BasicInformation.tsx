@@ -1,4 +1,5 @@
 import type { ContactFormData, FormErrors } from '@/app/contacte/types/form.types';
+import { siteConfig } from '@/app/_lib/siteConfig';
 
 interface BasicInformationProps {
   formData: ContactFormData;
@@ -15,7 +16,18 @@ export const BasicInformation = ({ formData, updateField, errors, markFieldAsTou
   return (
     <div className="space-y-4">
       <h2 className="text-2xl font-bold">Informació de Contacte</h2>
-      
+
+      {/* Adreça del centre. Els valors venen de siteConfig (les mateixes
+          variables que alimenten el JSON-LD), per no duplicar la dada. */}
+      <address className="not-italic text-sm sm:text-base leading-relaxed border-l-4 border-shakespeare pl-4 py-1">
+        <span className="block font-semibold">{siteConfig.businessName}</span>
+        {siteConfig.businessStreet && <span className="block">{siteConfig.businessStreet}</span>}
+        <span className="block">
+          {siteConfig.businessPostalCode && `${siteConfig.businessPostalCode} `}
+          {siteConfig.businessAddress}
+        </span>
+      </address>
+
       <div>
         <label htmlFor="name" className="block text-sm font-medium mb-1">
           Nom complet <span className="text-red-500!">*</span>
