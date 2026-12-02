@@ -1,5 +1,5 @@
 "use client"
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 import { Turnstile, type TurnstileInstance } from '@marsidev/react-turnstile';
 import { useContactForm } from '../hooks/useContactForm';
 import { siteConfig } from '@/app/_lib/siteConfig';
@@ -24,6 +24,7 @@ export const ContactForm = () => {
     } = useContactForm();
 
     const turnstileRef = useRef<TurnstileInstance | null>(null);
+    const [turnstileFailed, setTurnstileFailed] = useState(false);
 
     // When the form is reset (success / honeypot silent-success) or when a
     // submission fails, clear the widget so the next submission gets a
@@ -71,23 +72,40 @@ export const ContactForm = () => {
                 {/* Privacy Policy */}
                 <PrivacyPolicy formData={formData} updateField={updateField} errors={errors} />
 
-                {/* Cloudflare Turnstile (invisible / managed) */}
+                {/* Cloudflare Turnstile (managed). Must stay visible: when Cloudflare
+                    asks for an interactive check, a hidden widget can never emit a token. */}
                 <Turnstile
                     ref={turnstileRef}
                     siteKey={siteConfig.turnstileSiteKey}
-                    onSuccess={(token) => setTurnstileToken(token)}
-                    onError={() => setTurnstileToken('')}
+                    onSuccess={(token) => {
+                        setTurnstileFailed(false);
+                        setTurnstileToken(token);
+                    }}
+                    onError={() => {
+                        setTurnstileToken('');
+                        setTurnstileFailed(true);
+                    }}
+                    onUnsupported={() => setTurnstileFailed(true)}
                     onExpire={() => {
                         setTurnstileToken('');
                         turnstileRef.current?.reset();
                     }}
                     options={{
                         theme: 'light',
-                        size: 'invisible',
+                        size: 'flexible',
                         action: 'contact_form',
                         refreshExpired: 'auto',
                     }}
                 />
+                {turnstileFailed && (
+                    <p role="alert" className="text-sm text-red-700">
+                        No s&apos;ha pogut completar la verificació de seguretat. Recarrega la pàgina o
+                        escriu-nos directament a{' '}
+                        <a href={`mailto:${siteConfig.contactEmail}`} className="underline">{siteConfig.contactEmail}</a>
+                        {' '}o per{' '}
+                        <a href={`https://wa.me/${siteConfig.contactPhoneWa}`} target="_blank" rel="noopener noreferrer" className="underline">WhatsApp</a>.
+                    </p>
+                )}
 
                 {/* Submit Button */}
                 <SubmitButton status={status} isFormValid={isFormValid()} />
